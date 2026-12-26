@@ -63,7 +63,7 @@ function pagina(inhoud, adres, titel, omschrijving, { index = true } = {}) {
     `<meta property="og:title" content="${esc(titel)}"><meta property="og:description" content="${esc(omschrijving)}"><meta property="og:url" content="${SITE}${adres}"><meta property="og:image" content="${SITE}/assets/deelbeeld.jpg"><meta name="twitter:card" content="summary_large_image">`,
     '<meta name="theme-color" content="#fff5e2">',
     '<link rel="icon" href="/assets/favicon.svg" type="image/svg+xml"><link rel="apple-touch-icon" href="/assets/icoon-180.png">',
-    '<link rel="preload" href="/assets/garnet-capitals-700.woff2" as="font" type="font/woff2" crossorigin><link rel="preload" href="/assets/josefin-sans.woff2" as="font" type="font/woff2" crossorigin>',
+    '<link rel="preload" href="/assets/garnet-capitals-700.woff2" as="font" type="font/woff2" crossorigin><link rel="preload" href="/assets/josefin-sans.woff2" as="font" type="font/woff2" crossorigin><link rel="preload" href="/assets/figtree.woff2" as="font" type="font/woff2" crossorigin>',
     '<link rel="stylesheet" href="/assets/stijl.css">',
     adres === '/' && ld(zaak),
     vragen.length && ld({ '@context': 'https://schema.org', '@type': 'FAQPage', mainEntity: vragen.map(v => ({ '@type': 'Question', name: tekst(v[1]), acceptedAnswer: { '@type': 'Answer', text: tekst(v[2]) } })) }),
